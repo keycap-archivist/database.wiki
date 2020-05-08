@@ -13,6 +13,7 @@ Artisans Makers
 - [C.Y.O Keycaps](https://github.com/zekth/too-much-artisans-db/wiki/C.Y.O-Keycaps)
 - [Clack Factory](https://github.com/zekth/too-much-artisans-db/wiki/Clack-Factory)
 - [CozCaps](https://github.com/zekth/too-much-artisans-db/wiki/CozCaps)
+- [CYSM](https://github.com/zekth/too-much-artisans-db/wiki/CYSM)
 - [Deathcaps](https://github.com/zekth/too-much-artisans-db/wiki/Deathcaps)
 - [Dollartacos](https://github.com/zekth/too-much-artisans-db/wiki/Dollartacos)
 - [Fraktal Kaps](https://github.com/zekth/too-much-artisans-db/wiki/Fraktal-Kaps)
