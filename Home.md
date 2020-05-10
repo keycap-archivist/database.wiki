@@ -1,1 +1,1 @@
-Welcome to the Too much artisan DB. Feel free to browse the artists in the sidebar.
+Welcome to the Keycap Archivist database. Feel free to browse the artists in the sidebar.
