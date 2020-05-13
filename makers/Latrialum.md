@@ -38,7 +38,7 @@
 ## Exalted
 |  |  |  |   |
 | --- | --- | --- | --- |
-|<img width="250" src="https://lh4.googleusercontent.com/oyO9-9tCAyWU8bwzGFn4-13qhk4ZBM1fbU4bKnBFB0T7glwyy_rMzfFi1JfjB4b4dkR2MFoBEuwJI-XXCvXAxP9uaQdgn7-34fEoXbTDGuOJxkNnuYX82FIMFVltyi-jGw"/><br/>Exalted Luna|<img width="250" src="https://lh5.googleusercontent.com/0827ruDbfy6Lm4REI_RE5LcOe3RLufqCzcsdz4DCmQrNCeyA4gg8Q-ZKk4fXv4FWRsfROQzrg_Mze_3kYKpqah_2Dt5Q8MG3VGbgCp8ucyGlJn5GwEWbrDVNgkZLclOS2A"/><br/>Exalted Midnight |   | |
+|<img width="250" src="https://lh4.googleusercontent.com/oyO9-9tCAyWU8bwzGFn4-13qhk4ZBM1fbU4bKnBFB0T7glwyy_rMzfFi1JfjB4b4dkR2MFoBEuwJI-XXCvXAxP9uaQdgn7-34fEoXbTDGuOJxkNnuYX82FIMFVltyi-jGw"/><br/>Exalted Luna|<img width="250" src="https://lh5.googleusercontent.com/0827ruDbfy6Lm4REI_RE5LcOe3RLufqCzcsdz4DCmQrNCeyA4gg8Q-ZKk4fXv4FWRsfROQzrg_Mze_3kYKpqah_2Dt5Q8MG3VGbgCp8ucyGlJn5GwEWbrDVNgkZLclOS2A"/><br/>Exalted Midnight|<img width="250" src="https://lh4.googleusercontent.com/YE5VX5f1EZ5L-Kn8QKoLMwgEW8rsQqFukvn6D6becKND-TrZR6JtOQgyzzVOusTVrH5JfRGb6Ai9Z_2D6YGpTLZbC8hxw5g44RCUmlEZJtdEmLvHZJ3HeCRxg-7SYLE-Ng"/><br/>Exalted Oxidation|<img width="250" src="https://lh5.googleusercontent.com/erSEOdU_68JcLSNNrONoX_kA-74xnTlFE9zV6paWMJuExrC5ZM21__zMOth4trgEwJTijbp2ZVDbgp1vn2tiqurtwVnGB0yi0gKMou6FLMnORmsfnTwG6n-zw2FtLInzjQ"/><br/>Exalted Vitriol|
 
 
 
