@@ -1,6 +1,5 @@
 Artisans Makers
 
-- [Alpha Keycaps](https://github.com/keycap-archivist/database/wiki/Alpha-Keycaps)
 - [Artkey](https://github.com/keycap-archivist/database/wiki/Artkey)
 - [Backward Caps](https://github.com/keycap-archivist/database/wiki/Backward-Caps)
 - [Bad and Booj Keys](https://github.com/keycap-archivist/database/wiki/Bad-And-Booj-Keys)
