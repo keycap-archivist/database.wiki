@@ -32,6 +32,7 @@ Artisans Makers
 - [Nightcaps](https://github.com/keycap-archivist/database/wiki/Nightcaps)
 - [Nubbinator](https://github.com/keycap-archivist/database/wiki/Nubbinator)
 - [Polymer Salon](https://github.com/keycap-archivist/database/wiki/Polymer-Salon)
+- [PrimeCap](https://github.com/keycap-archivist/database/wiki/PrimeCap)
 - [Ritual Master](https://github.com/keycap-archivist/database/wiki/Ritual-Master)
 - [Sludgekidd](https://github.com/keycap-archivist/database/wiki/Sludgekidd)
 - [SodieCaps](https://github.com/keycap-archivist/database/wiki/SodieCaps)
