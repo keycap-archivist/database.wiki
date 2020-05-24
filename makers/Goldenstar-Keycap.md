@@ -15,6 +15,13 @@
 
 
 
+## El Tiga
+|  |  |  |   |
+| --- | --- | --- | --- |
+|<img width="250" src="https://lh4.googleusercontent.com/zWjFxCKYlThPEQszfDrzQHquF8_XGikiiWbMu2yGaPOkt6Airns_8qBW8c2ptS9AXF-S6vgibTWCWyXIKeBqUV1gyVkVo_nKeO0WMvo18qa75YE06q-viqfxvXGS-L-leg"/><br/>Carbon |   |   | |
+
+
+
 ## Franky
 |  |  |  |   |
 | --- | --- | --- | --- |
@@ -85,6 +92,13 @@
 
 
 
+## Leo
+|  |  |  |   |
+| --- | --- | --- | --- |
+|<img width="250" src="https://lh3.googleusercontent.com/_U6kd6TI9BcXE7b8ZwJ--lS60PMFiBjdU9F4z5QMLNLSgyFhOXHb4yBhgyXD91KOZgWsEEJPR0NNTH5wa3v__tSOGiNthMr_E_Cd4_YTT0DTA0hnGN_Dkq3jQOnnHYOLpA"/><br/>Carbon |   |   | |
+
+
+
 ## Libi
 |  |  |  |   |
 | --- | --- | --- | --- |
@@ -135,8 +149,9 @@
 ## Solunar
 |  |  |  |   |
 | --- | --- | --- | --- |
-|<img width="250" src="https://lh5.googleusercontent.com/tAOH9eUKhTfFrv_rwKbmYXnvQM8NlZsDhMf_HiULrn_-ZhEeN0NorfxjVK417BrE7Nfz0ndNhCJvEQ4AODBaXBxIpc_Bezilij6tb1GASZ7_jg7KaxeICj2mc01gbwoLJw"/><br/>Celestial|<img width="250" src="https://lh3.googleusercontent.com/4i12jMpZVeYYoTq6Kjk_dnOUwiGYqR-OraL1BE39yfeZP-KYC8ABNP5jkSmWlvX2MWhmoFPJpcdnwG84Bm-U7hKmuaQ7c-wSi8cbMJx8dTBRPrPg28Su8lxPv7M051Vw8Q"/><br/>Freedom|<img width="250" src="https://lh3.googleusercontent.com/hSQOCJTrOvuAvX6H9d4shE86aDutUbxlE-1WZNknRYmYydmhEHAuTi6xD945PnY8JLmxxSwoRgkr_WRQwzErOsfWZpm7qsHUVpaDJfx0gH_KtzJl9Ojhat2F5cZB-47QNw"/><br/>Red Sun (1/1)|<img width="250" src="https://lh4.googleusercontent.com/XcqWYHTXsesOwab0j1ESwJTGoi6W2tizB8YDeMBpeT0acOSUDeFjPUtvsXJV3LE5V1NOv-jekRCwXKHgodNqcRlT-VNcYxCkqv3ht2xR3cIAcAyhUhTw0TnoMspLOHaAOA"/><br/>Roostery|
-|<img width="250" src="https://lh5.googleusercontent.com/tSF7WAL7rg9DoqCJo2pfXbA8uUxONhW7zojGfnCeSWr-9gpSTxHYp-89pb_rSt_Lib8-tFrHFvWFJTEsoikDjLqoQzrhYqu7qPKOrvqdxVQO5kZ11lvEeRkUEajIeNWhig"/><br/>Roostery (Eclipse 1/1)|<img width="250" src="https://lh3.googleusercontent.com/5F9YOD0Y2TO_Ht-aVyGh8hDMJ48wr9l6uJNcWCbhfuGnPrKE0sHU7uQyrVI3u1AaL65dW7b88DdZYQ1eosmYAlZ7Nr0zPkc6sgjB-tuJf3ZaxigxmCgso93hgb_pfdtikw"/><br/>Vivid|<img width="250" src="https://lh4.googleusercontent.com/lLeu2KKQDMaNityxN9QzNLQFFOm-pF2mvZ4jh3hQvxSQmozvtygycZTMZO2RdVRyVPYXMrhq8uIxPMCqH3PsiSldBSyvG7WpjeHAqqOL9N6Ra9xS9WzLE5EMaRjfZfVubg"/><br/>Vivid (EYES 1/1) | |
+|<img width="250" src="https://lh6.googleusercontent.com/l1l57nEB3uCfnrmnnQPurBVIz2R9wfQDImJi0N2DFaIC9SGBaYF-ihPDQ5Bwnj-ljUY6bT0AZR-adBDieg33aNgB6SRN70PfkPA3I-i_LOYuE97itzFfsKtZvoz23Eidew"/><br/>Carbon|<img width="250" src="https://lh5.googleusercontent.com/VBnHYDZxwc4OWBrBEi4GKv63qkClSlt72NhZDY5HaT9nQm09gJSXNOFCr70hGuu8pAjAPnXkjsEQ4DFKZeplSbKLnbr6diR7BX2YE0tygWghIjLzqKqN9P2m8Ll_RbG-xQ"/><br/>Carbon (1/1)|<img width="250" src="https://lh5.googleusercontent.com/tAOH9eUKhTfFrv_rwKbmYXnvQM8NlZsDhMf_HiULrn_-ZhEeN0NorfxjVK417BrE7Nfz0ndNhCJvEQ4AODBaXBxIpc_Bezilij6tb1GASZ7_jg7KaxeICj2mc01gbwoLJw"/><br/>Celestial|<img width="250" src="https://lh3.googleusercontent.com/4i12jMpZVeYYoTq6Kjk_dnOUwiGYqR-OraL1BE39yfeZP-KYC8ABNP5jkSmWlvX2MWhmoFPJpcdnwG84Bm-U7hKmuaQ7c-wSi8cbMJx8dTBRPrPg28Su8lxPv7M051Vw8Q"/><br/>Freedom|
+|<img width="250" src="https://lh3.googleusercontent.com/hSQOCJTrOvuAvX6H9d4shE86aDutUbxlE-1WZNknRYmYydmhEHAuTi6xD945PnY8JLmxxSwoRgkr_WRQwzErOsfWZpm7qsHUVpaDJfx0gH_KtzJl9Ojhat2F5cZB-47QNw"/><br/>Red Sun (1/1)|<img width="250" src="https://lh4.googleusercontent.com/XcqWYHTXsesOwab0j1ESwJTGoi6W2tizB8YDeMBpeT0acOSUDeFjPUtvsXJV3LE5V1NOv-jekRCwXKHgodNqcRlT-VNcYxCkqv3ht2xR3cIAcAyhUhTw0TnoMspLOHaAOA"/><br/>Roostery|<img width="250" src="https://lh5.googleusercontent.com/tSF7WAL7rg9DoqCJo2pfXbA8uUxONhW7zojGfnCeSWr-9gpSTxHYp-89pb_rSt_Lib8-tFrHFvWFJTEsoikDjLqoQzrhYqu7qPKOrvqdxVQO5kZ11lvEeRkUEajIeNWhig"/><br/>Roostery (Eclipse 1/1)|<img width="250" src="https://lh3.googleusercontent.com/5F9YOD0Y2TO_Ht-aVyGh8hDMJ48wr9l6uJNcWCbhfuGnPrKE0sHU7uQyrVI3u1AaL65dW7b88DdZYQ1eosmYAlZ7Nr0zPkc6sgjB-tuJf3ZaxigxmCgso93hgb_pfdtikw"/><br/>Vivid|
+|<img width="250" src="https://lh4.googleusercontent.com/lLeu2KKQDMaNityxN9QzNLQFFOm-pF2mvZ4jh3hQvxSQmozvtygycZTMZO2RdVRyVPYXMrhq8uIxPMCqH3PsiSldBSyvG7WpjeHAqqOL9N6Ra9xS9WzLE5EMaRjfZfVubg"/><br/>Vivid (EYES 1/1) |   |   | |
 
 
 
@@ -185,5 +200,6 @@
 ## Zed
 |  |  |  |   |
 | --- | --- | --- | --- |
-|<img width="250" src="https://lh6.googleusercontent.com/itQSzx6ArxoIgFvchEhigbkUSd0j_cXdsySh0aXATGZYy0x01NqTklZlC5ZwXvwCtep-AgFhmXbXgJFmByXPm5ACiACgbiLge5UVe38BFpM-ByzTuXzoArkNHdaK8yGauA"/><br/>Celestial|<img width="250" src="https://lh4.googleusercontent.com/bck4kMh5u8t90sU1yM4s5IqF-9c3qt1vkZzdLW-wOD6Y7H4DljkAFm2G1C28TeEDRF4XLaBrqIOmBnEDG3YE59aKJ6iMDSSrzrgluYeLWoahWv8vCsQTojdYXy687BYaDA"/><br/>Freedom|<img width="250" src="https://lh5.googleusercontent.com/OgKFg5e12LEM0UrP4G2JKdrPMQI8ikMrG_W5Z3V243ghSp8BGVGHGtKZNXffiiDcCcLLHErpcqJTmyFSqDC9ZZ4bQ_u58NkDgyAfaEohbufFTPs8M5QjrI5pNdNyuNuMHQ"/><br/>Roostery|<img width="250" src="https://lh3.googleusercontent.com/Hdwnw5rfKDMKfFgNCnjcMqmySMwoJwGhqWUQ3o4RO4JOUdUX460vxHEIhaYW0HEXpf8WjwioWxcHNEXV9-oF21zA80omOw8Yue771YkxC2UeUsiovoZ-MUkCIfphRTaT9A"/><br/>Vivid|
+|<img width="250" src="https://lh4.googleusercontent.com/POGea3FvIOqRwb1zpGJA4A-_mYvTnOGDxRQFTxOUtNpCgP7v0Mk1eY5yecj63lJpapazJQdiyd2c0vU7Yj3887wRdLbrfvcIh7irRTqkL-qyVG7xbprAIDkPtpccqERB5w"/><br/>Carbon|<img width="250" src="https://lh6.googleusercontent.com/itQSzx6ArxoIgFvchEhigbkUSd0j_cXdsySh0aXATGZYy0x01NqTklZlC5ZwXvwCtep-AgFhmXbXgJFmByXPm5ACiACgbiLge5UVe38BFpM-ByzTuXzoArkNHdaK8yGauA"/><br/>Celestial|<img width="250" src="https://lh4.googleusercontent.com/bck4kMh5u8t90sU1yM4s5IqF-9c3qt1vkZzdLW-wOD6Y7H4DljkAFm2G1C28TeEDRF4XLaBrqIOmBnEDG3YE59aKJ6iMDSSrzrgluYeLWoahWv8vCsQTojdYXy687BYaDA"/><br/>Freedom|<img width="250" src="https://lh5.googleusercontent.com/OgKFg5e12LEM0UrP4G2JKdrPMQI8ikMrG_W5Z3V243ghSp8BGVGHGtKZNXffiiDcCcLLHErpcqJTmyFSqDC9ZZ4bQ_u58NkDgyAfaEohbufFTPs8M5QjrI5pNdNyuNuMHQ"/><br/>Roostery|
+|<img width="250" src="https://lh3.googleusercontent.com/Hdwnw5rfKDMKfFgNCnjcMqmySMwoJwGhqWUQ3o4RO4JOUdUX460vxHEIhaYW0HEXpf8WjwioWxcHNEXV9-oF21zA80omOw8Yue771YkxC2UeUsiovoZ-MUkCIfphRTaT9A"/><br/>Vivid |   |   | |
 
