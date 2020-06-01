@@ -1,6 +1,7 @@
 Artisans Makers
 
 - [Alpha Keycaps](https://github.com/keycap-archivist/database/wiki/Alpha-Keycaps)
+- [Archetype](https://github.com/keycap-archivist/database/wiki/Archetype)
 - [Artkey](https://github.com/keycap-archivist/database/wiki/Artkey)
 - [Backward Caps](https://github.com/keycap-archivist/database/wiki/Backward-Caps)
 - [Bad and Booj Keys](https://github.com/keycap-archivist/database/wiki/Bad-And-Booj-Keys)
@@ -17,7 +18,9 @@ Artisans Makers
 - [Deathcaps](https://github.com/keycap-archivist/database/wiki/Deathcaps)
 - [Dollartacos](https://github.com/keycap-archivist/database/wiki/Dollartacos)
 - [Fraktal Kaps](https://github.com/keycap-archivist/database/wiki/Fraktal-Kaps)
+- [Frumpzkeys](https://github.com/keycap-archivist/database/wiki/Frumpzkeys)
 - [Goldenstar Keycap](https://github.com/keycap-archivist/database/wiki/Goldenstar-Keycap)
+- [Gothcaps](https://github.com/keycap-archivist/database/wiki/Gothcaps)
 - [Grimey as Fuck](https://github.com/keycap-archivist/database/wiki/Grimey-As-Fuck)
 - [Hello Caps](https://github.com/keycap-archivist/database/wiki/Hello-Caps)
 - [Hunger Work Studio](https://github.com/keycap-archivist/database/wiki/Hunger-Work-Studio)
@@ -38,5 +41,6 @@ Artisans Makers
 - [SodieCaps](https://github.com/keycap-archivist/database/wiki/SodieCaps)
 - [TinyMakesThings](https://github.com/keycap-archivist/database/wiki/TinyMakesThings)
 - [Tokkipee](https://github.com/keycap-archivist/database/wiki/Tokkipee)
+- [trmk](https://github.com/keycap-archivist/database/wiki/Trmk)
 - [Wildstory Caps](https://github.com/keycap-archivist/database/wiki/Wildstory-Caps)
 - [Zorbcaps](https://github.com/keycap-archivist/database/wiki/Zorbcaps)
