@@ -1,12 +1,12 @@
 
-## Anatomy blank
+## Anatomy blank (2020)
 |  |  |  |   |
 | --- | --- | --- | --- |
 |<img width="250" src="https://lh3.googleusercontent.com/ciaZlVtXGvhrUtF2dNkxVmfl54JIL8PCg1tO0iOzcqvZwltmoKil2ZpADeoJ7vDv5XLdo4MFaqMwhK_xzGGDrXAE1laZUC6fjZ9w-sknTUOc7f0LwoE7WybgxsZedz46vg"/><br/>Placeholder |   |   | |
 
 
 
-## Bongo Cat V1
+## Bongo Cat V1 (2018)
 |  |  |  |   |
 | --- | --- | --- | --- |
 |<img width="250" src="https://lh4.googleusercontent.com/DEpNIlZ8tAdrXEV5369Yvph9DAFjhHjAYppXdh8H_sFlpXbO3U0XxjwlLooL-dou_oqMF8ic0VOqUGfnq-2_nSVFgufRCLpmW1BHOwxcG1EDxAnibrriJ7T9YfuGcWH8pw"/><br/>3D|<img width="250" src="https://lh4.googleusercontent.com/wXstL_0YBb4rYIZSpcsIzsbsdSArxkSmKRxpVopAHNUTQztppXjX5Rtcf8srK7VpLlCcy-X6bAy3zByZLX5r_d0WSirUgKwcj7LuwvfKiZvXPWnysRxYhBpn_8EqcvxPew"/><br/>All Hallow’s Eve|<img width="250" src="https://lh4.googleusercontent.com/0BGYSnZjOWwFwgyR0vk1sIyh9j9j2V7i6LdQAd4wE-OhHbqmygtVLHXsM1Jg3lAQh8Qdz4QS-1rdYvCfK-YoGN8oqV7gQCuPFIHnXPEgx1y_a6GD0LCvsnmJQXtba0mneg"/><br/>Flavored Ice|<img width="250" src="https://lh4.googleusercontent.com/acK0ZJ7wCC4F82JefWHVbjqkQaBIKANLBF9hGg7ZAJQdiy8UQwV78RPK8gcmlgkqJZQRbWJySgzl9IZASP79oW1ecOlGE208xa-weKTrXqvkE1jglkLbPD3QCscnKn51ng"/><br/>OG|
@@ -14,7 +14,7 @@
 
 
 
-## Bongo Cat V2
+## Bongo Cat V2 (2019)
 |  |  |  |   |
 | --- | --- | --- | --- |
 |<img width="250" src="https://lh5.googleusercontent.com/S5MojGvy0UBPMTagYmaDxl6oyiDCHdmDakoaC1HrTJKh6Fs3IF0WCWfCM7OhvRndH1OcGlDfk_pUDWIEjCenHu-mQjlW_JJUjdet5-LyTxFfjP4ctJnlcchf_lpVgdiT-Q"/><br/>Arcade flör|<img width="250" src="https://lh3.googleusercontent.com/8Efkw_45Mt09ydBCnhbbEGoiMQWKPXpisXSdOYv45edPOOKhoLmFKEoTuJpjfQ0rDb1bsMFbWlLckLMIzGi2PAqowWUwrZ3gSEFrLKN3jReQD8upqdUhATRNOHkd5cbYDA"/><br/>Artemis|<img width="250" src="https://lh3.googleusercontent.com/OglwJpYWC_J6tWDRp_GqfPOv1Rt29J-SHfi8C4sEc1YR5wtqADCJXUhIcZz_88XdFk7WoT9O8aEhfJpcBrnoBp8o8raHnFglP9iyqwAUIWG4nJ8XPJwlOr7s2nb9lXGMOQ"/><br/>Bong-o Cat|<img width="250" src="https://lh5.googleusercontent.com/YOpJvZOlc4rA7aXlR_Sx_yYQU-scb2WS4bmmUTr3HC5fgch0ql2qdhBY_Yue9ZUNcCapbG7kE83ciLmaKuOukH6MWQeaSXQyiyLXwQ2UbCtOi7db-tmglzv6ndNvsckcjQ"/><br/>BugCat|
@@ -50,26 +50,26 @@
 ## Misc. Unreleased
 |  |  |  |   |
 | --- | --- | --- | --- |
-|<img width="250" src="https://lh5.googleusercontent.com/UryxpdH41YNDDJsW1JmalibzOGJEzjN-dLu-OXrMHE2nR6Gg2syG31NJZT0QiFgwFN1uSoVnT2ZfOU0qUGC4KjOuhPI3hJREoQH3oJHUkbwX-ojOkoVQF-6e3oHW_CNyMQ"/><br/>(no name)|<img width="250" src="https://lh4.googleusercontent.com/ccCSkAw0TspTSgPS5HXVNyPDILoPer_-SYmXItUmZcEUTPG1iH3L7A0RpSYVzt05xQ1ti_igG4GGeu3bctsZgMzCzpcySxpqHwwxsbe08NY9JM-KOX2ZnuC__yHvkDhK1w"/><br/>(no name)|<img width="250" src="https://lh4.googleusercontent.com/NtdnDIQ0OvcygdldAwCj9-ksqIDdMJdEUJAP2Qy9nyhxiNoKzj0ZfuueMlPOxQ-tr2prc_iWeMsqNBryBHuaKcIWpedn1idF5766bsEO0mU0x_z_Uyo-evmOQ1v4cN7nEQ"/><br/>Cat burglar (Hello? x Boomsnap)|<img width="250" src="https://lh6.googleusercontent.com/FRYREJytVxa_TK2nEIOXiC14aLqoMQq2PPkLdEw47e6HUPrZeghSTEO16qdvcVpeWCpTxCd_F253FyddZm0TTeSkFdvrWYmB-8m1VSSLlk8oz4HxTvNE00DKnbUFCuhnig"/><br/>Chameleon|
-|<img width="250" src="https://lh4.googleusercontent.com/A_0a8LnUi5RshBaI8GFm0bbC-IUM05SmTDT6exzmfMGc4u2Q5FQ0aQRuf8omtyAgrK4CJJevRoewJJyqqA1msfj6uKsBxM7kn4OKrqbk1bQGN3OaFKouNEMtbni8yMh1ZQ"/><br/>Kraken|<img width="250" src="https://lh5.googleusercontent.com/_DOeE52aVfpWOZ09_zfpu7MfdxvHiQKrQrJM6lUg9EI6us0GDvZJR_gIgaoH2DkzE4SnAFc2wTdAl7U8Yxzq7M-okxS0q30uYqyl-HWxJO78QnL8CwUJJTbEo1FVNEMzgA"/><br/>Misfit|<img width="250" src="https://lh6.googleusercontent.com/y2odPvoWK8r8RN4sWjWRLS-ydtcrv70a869BTJ--KdnicUwN21vbMO9bhhEpipBqQ-1wcxoM4LLBfab6dpFiwQ_kWXFlUH2t9Sag5fDwy334g-gzNU17i7mYDhIQjBt8-A"/><br/>Schrodinger blank | |
+|<img width="250" src="https://lh5.googleusercontent.com/UryxpdH41YNDDJsW1JmalibzOGJEzjN-dLu-OXrMHE2nR6Gg2syG31NJZT0QiFgwFN1uSoVnT2ZfOU0qUGC4KjOuhPI3hJREoQH3oJHUkbwX-ojOkoVQF-6e3oHW_CNyMQ"/><br/>(2018)|<img width="250" src="https://lh4.googleusercontent.com/ccCSkAw0TspTSgPS5HXVNyPDILoPer_-SYmXItUmZcEUTPG1iH3L7A0RpSYVzt05xQ1ti_igG4GGeu3bctsZgMzCzpcySxpqHwwxsbe08NY9JM-KOX2ZnuC__yHvkDhK1w"/><br/>(2019)|<img width="250" src="https://lh5.googleusercontent.com/vs_tVOElRcl40Z2-ND5TIIz1F8EadBj0X1wNIrWJFq-vam4euBg-l_daf_R0KNnKuHEp5GE9Yd6zWOFQly1zOi7XTR3lwdqG8g-CeLsE81KwMRRuFXjiyV9DmbxUT9Wnxg"/><br/>Bubbly blank (2018)|<img width="250" src="https://lh4.googleusercontent.com/NtdnDIQ0OvcygdldAwCj9-ksqIDdMJdEUJAP2Qy9nyhxiNoKzj0ZfuueMlPOxQ-tr2prc_iWeMsqNBryBHuaKcIWpedn1idF5766bsEO0mU0x_z_Uyo-evmOQ1v4cN7nEQ"/><br/>Cat burglar (Hello? x Boomsnap) (2019)|
+|<img width="250" src="https://lh6.googleusercontent.com/FRYREJytVxa_TK2nEIOXiC14aLqoMQq2PPkLdEw47e6HUPrZeghSTEO16qdvcVpeWCpTxCd_F253FyddZm0TTeSkFdvrWYmB-8m1VSSLlk8oz4HxTvNE00DKnbUFCuhnig"/><br/>Chameleon (2018)|<img width="250" src="https://lh4.googleusercontent.com/A_0a8LnUi5RshBaI8GFm0bbC-IUM05SmTDT6exzmfMGc4u2Q5FQ0aQRuf8omtyAgrK4CJJevRoewJJyqqA1msfj6uKsBxM7kn4OKrqbk1bQGN3OaFKouNEMtbni8yMh1ZQ"/><br/>Kraken(2018)|<img width="250" src="https://lh5.googleusercontent.com/_DOeE52aVfpWOZ09_zfpu7MfdxvHiQKrQrJM6lUg9EI6us0GDvZJR_gIgaoH2DkzE4SnAFc2wTdAl7U8Yxzq7M-okxS0q30uYqyl-HWxJO78QnL8CwUJJTbEo1FVNEMzgA"/><br/>Misfit(2019)|<img width="250" src="https://lh6.googleusercontent.com/y2odPvoWK8r8RN4sWjWRLS-ydtcrv70a869BTJ--KdnicUwN21vbMO9bhhEpipBqQ-1wcxoM4LLBfab6dpFiwQ_kWXFlUH2t9Sag5fDwy334g-gzNU17i7mYDhIQjBt8-A"/><br/>Schrodinger blank(2019)|
 
 
 
-## Nightcaps x Hello? Fugkotsu
+## Nightcaps x Hello? Fugkotsu (2019)
 |  |  |  |   |
 | --- | --- | --- | --- |
 |<img width="250" src="https://lh6.googleusercontent.com/UkXUNvjidO7DjgtkPWygSR2MNW5rTjrY8xtjB1fMBdKxs8lShN2dQ4Ex-71SbKTRP3gCbxDX42RP49Wsgp5OnOhCD5m7mglqAJE9KgjvXXweSXH8ZkEbirrjFo4vqdXqaA"/><br/>Sculpt |   |   | |
 
 
 
-## No face bongo cat
+## No face bongo cat (2019)
 |  |  |  |   |
 | --- | --- | --- | --- |
 |<img width="250" src="https://lh6.googleusercontent.com/E250B0sqwNlh7NsjCC47RRa3fkuRMDnn-ou1etsIcE45OM4q5g3OUsy47jw_hlziq7U0f15hAOelkifwZU0mMQc2nrXgecKw9bif5jr_TCJs6o89BUR2LlFne3-ATRogSA"/><br/>Ditto|<img width="250" src="https://lh4.googleusercontent.com/O_aoj_Tm8iiA5Ih-tuuxHGjE2t65wJUQLVjYRXXOwypSVxGsJlK4-3jHsN5ZBwK1V7gY3MvlYlVrEwCSpGUVPn2y1OiLzX1zPZxLoXPf4vuiNAVlhlasAlXzwTUVEbPqkw"/><br/>Gamer fuel|<img width="250" src="https://lh3.googleusercontent.com/LwPHLCF0lIz0q9jtPScHEm4n8RTawW1kDnulsfWM9O2TOUXcyHpVsLHgjZ3p3Y0JduGZqeizy7uQxTVk86z7sekldQg4PEriFNwiQj7K4bHj1jqsGtPJfj_ezqUqHZx_Vg"/><br/>Ramen | |
 
 
 
-## Plague Doctor
+## Plague Doctor (2018)
 |  |  |  |   |
 | --- | --- | --- | --- |
 |<img width="250" src="https://lh5.googleusercontent.com/avvWxzLOyEOUm6ztnhtxq4erqaIkyGPwe6utS0hFXtd8fVOQE1b-AU32UrOxJJIG0biztV2pbETCAT9b78cy90DKfZz5LeQ0tb7OBWCJvi1ee3Z-XcdEuDJkB2YEHdr5Gg"/><br/>Ghost town|<img width="250" src="https://lh4.googleusercontent.com/Z5u5p4ni2Vd8cN8xR6CY7svUxTWkRkQyGerEHww8Oeiz-NXFUFuOVQZmFuMR7UsaCSSxCJePumjAJVIRry7yItS0aqgxDtx8yvhktLxmqimiRKQfDPZZ1Cqda0ouQovwCQ"/><br/>Homecoming|<img width="250" src="https://lh4.googleusercontent.com/csZrAP-kFYx1QJZnq7Qpg3QfTuXoY9tnJTSxABLsSsmvN2WwBtD3EcCBVfE56ktsXl0jd37kik8NjJnO7uvsaZZ-pqGKwgtVUjd3BdV9FxO0hieZAi1znOcpieV33wS5zg"/><br/>Raven|<img width="250" src="https://lh4.googleusercontent.com/zHSkAF2DeBiJIaG0L9OhtAvB0HqAVyd0uB-3ZJhXAepm756obKTsFiTsJ-YLaFL_CkDiQqC6jNqgS8XGJw46dBG5YozPxRnNO9Yyz_tEVnmhScg8D2o966_RpxxfcfOtgQ"/><br/>Retro|
@@ -77,7 +77,7 @@
 
 
 
-## Pockey
+## Pockey (2018)
 |  |  |  |   |
 | --- | --- | --- | --- |
 |<img width="250" src="https://lh5.googleusercontent.com/sbUWf-sDCZs7y0e6vPH6Ks9Y8CamfW84Cg1mHo0dSCJmfpW4Gw3kDDQxcMIxUMZ4HqPxWCQqk1djpBPQVi_CzdbQuqK0kV49usq3D93RFg65OxhEBr8IxwMB0S-2wUImeA"/><br/>Lime|<img width="250" src="https://lh5.googleusercontent.com/QaeTExRrC7siGn8GG9bhTeZmn0pV5JZ2TXybryyP3RIpuXJe9tflYx_7wBsnGWUYTTbtuzTHe-haKI2-3_Ii3ZJVxz1K3nW9hnyQx2VaRccuyU33ZeXEOPAvLfQX5Bv3lw"/><br/>OG|<img width="250" src="https://lh4.googleusercontent.com/51DtbWGfdquBkgPtFq7tkkTuC7drQgWIHpgt7fRCo8DU__aet-7Ji8IEWthWtPpwgDrdCR8pdEZ4X6y7BtB9G0U97CktZKjkobwlKqi9kbrIPwCYBl_FGGQsSVOu1aXFeA"/><br/>Sculpt|<img width="250" src="https://lh4.googleusercontent.com/Tyjxbl4rpho7BFOf6fnnq_Y_qGBIENJ6YX6r7yIiv9On-gBQus9W2Nf_q7VJlsq2dOCWdDiMtH4b6x4KxoUNkp1wb92lKEtPB-dXGkHC7tiBgQhMna67rguO6PIlQl5vnw"/><br/>Seashine|
@@ -85,7 +85,7 @@
 
 
 
-## Schrodinger Cat
+## Schrodinger Cat (2019)
 |  |  |  |   |
 | --- | --- | --- | --- |
 |<img width="250" src="https://lh6.googleusercontent.com/JCqhPuHfwKPEPv0Zpl2LQNfQ1SJD_EgZz2Vd8fFK1uXnsqoQArZoeIyTP_IsA1u9i1T_xT1nd4vTFKxc290NrA1xS_2e1OGls2qPw8doK2hPg_TIVLbjG4UXqZtpEXNUGA"/><br/>Abyss|<img width="250" src="https://lh4.googleusercontent.com/ShFrmEHs9iWPBZPn-spahGBAylfHvZr4Ky73dAwaYzD8cWJZc8PA32N718qJx6u9TpopfVk5hBpfSL0Y4ZWE9QO1U13lBfC8S50dqvVaTigC5xhzZacqazoBxYiXzGGkbg"/><br/>Artemis|<img width="250" src="https://lh5.googleusercontent.com/2B8U2O0J0NBQ9WWrQWILrADieF0p4afKReSQvhP1crPvTMmP7jW_aDQsnI36Z_7ypYniCjxvSQ-gyWKMLb2g5bOjr9vKTn99GLjJGosKypp-iUIfnWGDyau9klIWgk2-nA"/><br/>Cheshire|<img width="250" src="https://lh6.googleusercontent.com/Yvcrq9fvlFXvmcCX2kxMwVDEaMtSVHm3HSphLWUqNNgZq_Bdyk-pU5Sj_q8MmGbH0FQK0rllQDIz-pWkTaXxIk6_hO18xA811BicxCL1IkD140mk4ssjvK3BAhgelkrWZA"/><br/>Cheshire 2010|
